@@ -1,0 +1,31 @@
+# ---------- Derleme çıktıları ----------
+*.exe
+*.out
+a.out
+*.o
+*.obj
+*.gch
+*.pch
+*.ilk
+*.pdb
+*.dll
+*.so
+*.a
+*.lib
+bin/
+obj/
+build/
+
+# ---------- İşletim sistemi ----------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# ---------- Editör ----------
+.vscode/
+.idea/
+*.swp
+*~
