@@ -64,7 +64,7 @@ main()
     */
 
     char harfNotu;
-    printf("Büyük harfle harf notu giriniz: ");
+    printf("Buyuk harfle harf notu giriniz: ");
 	scanf("%c",&harfNotu);
 
     switch (harfNotu)
