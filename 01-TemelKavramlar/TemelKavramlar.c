@@ -1,103 +1,113 @@
 #include <stdio.h>   // temel girdi (input) ve çýktý (output) iþlemlerini yapabilmek için kullanýlan standart kütüphanedir.
 #include <stdbool.h> // bool, true ve false için gerekli kütüphanedir.
+
 // #include <kütüphane_adý> ile kütüphaneler dahil edilir.
 
-main()
+int main(void)
 {
-    /*
-    ============================================================
+    /* =========================================================
     1. DEÐÝÞKENLER VE VERÝ TÝPLERÝ
     ============================================================
     Deðiþkenler, program içerisinde veri saklamak için kullanýlýr.
 
-    int    -> Tam sayýlar
-    float  -> Ondalýklý sayýlar
-    double -> Daha yüksek hassasiyetli ondalýklý sayýlar
-    char   -> Tek karakter
-    bool   -> true veya false
+	Deðiþken tanýmlama: veri_tipi deðiþken_adý = deðer;
+	
+	veri tipleri:
+    	int    	 -> Tam sayýlar
+    	float  	 -> Ondalýklý sayýlar
+    	double 	 -> Daha yüksek hassasiyetli ondalýklý sayýlar
+    	char   	 -> Tek karakter
+    	char []  -> Çok karakter(string)
+    	bool   	 -> true veya false
 	
 	'A' -> Tek karakter (char)
-    "A" -> Karakter dizisi (string)
-
-    Deðiþken tanýmlama: veri_tipi deðiþken_adý = deðer;
-    Örnek: int yas = 20;
-    */
+    "A" -> Karakter dizisi (string) */
 
     int ogrenciNo = 101;
     float ortalama = 85.75f;
     double hassasHesap = 12.3456789;
     char harfNotu = 'A';
+    char ogrenciAdi[11] = "Veysel"; // en fazla 10 karakter + '\0'
     bool ogrenciMi = true;
-
-    /*
-    ============================================================
-    2. DEÐÝÞKENÝN DEÐERÝNÝ DEÐÝÞTÝRME
-    ============================================================
-    Deðiþkenlerin deðerleri sonradan deðiþtirilebilir.
-    */
     
-    ogrenciNo = 11; // ogrenciNo içinde 101 yerine artýk 11 var.
-    // "=" burada atama operatörüdür: "11 deðerini ogrenciNo deðiþkenine ata."
+    
+    /* =========================================================
+    2. DEÐÝÞKENÝN DEÐERÝNÝ DEÐÝÞTÝRME
+    ========================================================= */
+    
+    ogrenciNo = 11; // ogrenciNo içinde 101 yerine artýk 11 var
+    ogrenciMi = false; // ogrenciMi içinde true yerine artýk false var
 
-    /*
-    ============================================================
+
+    /* =========================================================
     3. printf() - EKRANA YAZDIRMA
     ============================================================
-    printf() ekrana bilgi yazdýrýr.
+    printf() ekrana bilgi yazdýrýr.(output)
 
-    %d -> int
+    %d -> int / bool (true = 1, false = 0)
     %f -> float / double
     %c -> char
     %s -> string
-    %d -> bool (true = 1, false = 0)
-
-    \n  -> Yeni satýr
-    %.2f -> Ondalýktan sonra 2 basamak gelir
-    %.3f -> Ondalýktan sonra 3 basamak gelir
-    %.7f -> Ondalýktan sonra 7 basamak gelir
-    */
+	%.xf -> Ondalýktan sonra x basamak gelir
+	
+    \n  -> Yeni satýr */
 
     printf("=== OGRENCI BILGI SISTEMI ===\n");
     printf("No: %d\n", ogrenciNo);
+    printf("Ogrenci Adi: %s\n",ogrenciAdi);
     printf("Ortalama: %.2f\n", ortalama);
     printf("Harf Notu: %c\n", harfNotu);
     printf("Hassas Deger: %.7f\n", hassasHesap);
     printf("Ogrenci Mi: %d\n", ogrenciMi);
 
-    /*
-    ============================================================
+
+    /* =========================================================
     4. scanf() - KULLANICIDAN VERÝ ALMA
     ============================================================
-    scanf() kullanýcýdan veri alýr.
+    scanf() kullanýcýdan veri alýr.(input)
 
     %d  -> int
     %f  -> float
     %lf -> double
     %c  -> char
-    %s  -> string
-
-    &yas -> yas deðiþkeninin bellekteki adresi.
-
-    scanf(), girilen deðeri deðiþkene yazabilmek için deðiþkenin adresine ihtiyaç duyar. Pointer konusunda & iþaretini daha ayrýntýlý göreceðiz.
-    */
+    %s  -> string 
+	
+	// &X -> X deðiþkeninin adresi. scanf deðeri oraya yazar.
+	
+	*/
 
     int yas;
     float boy;
 
-    printf("\n=== KULLANICI GIRIS PANELI ===\n");
+    printf("\n=== OGRENCI BILGI GUNCELLEME SISTEMI ===\n");
 
-    printf("Yasinizi giriniz: ");
-    scanf("%d", &yas);
+    printf("Ogrenci no giriniz: ");
+    scanf("%d", &ogrenciNo); 
 
-    printf("Boyunuzu metre cinsinden giriniz (orn: 1.75): ");
-    scanf("%f", &boy);
-
+    printf("Ogrenci adi giriniz: ");
+    scanf("%s", ogrenciAdi); // string girilirken "&" olmaz
+    
+    printf("Ogrenci ortalama giriniz: ");
+    scanf("%f",&ortalama);
+    
+    printf("Ogrenci harf notu giriniz: ");
+	scanf(" %c",&harfNotu); // Karakter girilirken %c'den önce bir boþluk gelir (Enter karakter algýlanmasýn diye)
+	
+	int ogrenciMiKontrollu;
+	printf("Ogrenci Mi(0/1): ");
+	scanf("%d", &ogrenciMiKontrollu);
+	ogrenciMi = (ogrenciMiKontrollu != 0);
+    // bool doðrudan %d ile okunmaz. %d bir int bekler, bool daha küçüktür; bellek bozulabilir
+	
     printf("\n--- Girilen Bilgiler ---\n");
-    printf("Yasiniz: %d\n", yas);
-    printf("Boyunuz: %.2f m\n", boy);
+    printf("No: %d\n", ogrenciNo);
+    printf("Ogrenci Adi: %s\n",ogrenciAdi);
+    printf("Ortalama: %.2f\n", ortalama);
+    printf("Harf Notu: %c\n", harfNotu);
+    printf("Hassas Deger: %.7f\n", hassasHesap);
+    printf("Ogrenci Mi: %d\n", ogrenciMi);
 
-    /*
-    ============================================================
+    /* =========================================================
     5. const - SABÝT DEÐER
     ============================================================
     const ile tanýmlanan deðiþkenin deðeri sonradan deðiþtirilemez.
@@ -110,4 +120,6 @@ main()
 
     const int maksimumNot = 100;
     printf("Maksimum Not: %d\n", maksimumNot);
+    
+    return 0;
 }
