@@ -3,7 +3,7 @@
 
 // #include <kütüphane_adý> ile kütüphaneler dahil edilir.
 
-int main(void)
+main()
 {
     /* =========================================================
     1. DEÐÝÞKENLER VE VERÝ TÝPLERÝ
@@ -121,5 +121,4 @@ int main(void)
     const int maksimumNot = 100;
     printf("Maksimum Not: %d\n", maksimumNot);
     
-    return 0;
 }

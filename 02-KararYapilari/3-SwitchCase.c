@@ -2,8 +2,7 @@
 
 main()
 {
-    /*
-    ============================================================
+    /* =========================================================
                             SWITCH
     ============================================================
 
@@ -25,12 +24,10 @@ main()
                 // Hiçbir case eþleþmezse çalýþýr.
         }
 
-    break: Ýçinde bulunduðu switch bloðundan çýkar. Döngülerde tekrar göreceðiz.
+    break: Ýçinde bulunduðu switch bloðundan çýkar.
+		break yazýlmazsa eþleþen case'den sonraki case'ler de çalýþmaya devam edebilir. Buna "fall-through" denir.
 
-    break yazýlmazsa eþleþen case'den sonraki case'ler de çalýþmaya devam edebilir. Buna "fall-through" denir.
-
-    default: Hiçbir case eþleþmezse çalýþýr.
-    */
+    default: Hiçbir case eþleþmezse çalýþýr. */
 
     int secim = 2;
 
@@ -53,15 +50,13 @@ main()
             break;
     }
 
-    /*
-    ============================================================
+    /* =========================================================
                        SWITCH ÝLE NOT SÝSTEMÝ
     ============================================================
 
     char karakterlerle çalýþabildiði için harf notlarýnda switch kullanabiliriz.
 
-    'A', 'B', 'C' gibi karakterler tek týrnak içinde yazýlýr.
-    */
+    'A', 'B', 'C' gibi karakterler tek týrnak içinde yazýlýr. */
 
     char harfNotu;
     printf("Buyuk harfle harf notu giriniz: ");

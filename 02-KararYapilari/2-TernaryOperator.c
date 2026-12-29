@@ -2,8 +2,7 @@
 
 main()
 {
-    /*
-    ============================================================
+    /* =========================================================
                         TERNARY OPERATÖR
     ============================================================
 
@@ -13,9 +12,7 @@ main()
 
     Koþul doðruysa "doðruysa_deðer", yanlýþsa "yanlýþsa_deðer" kullanýlýr.
 
-    Ternary operatör bir deðer üretir. Bu deðer bir deðiþkene atanabilir.
-
-    */
+    Ternary operatör bir deðer üretir. Bu deðer bir deðiþkene atanabilir. */
 
     int puan = 70;
 
