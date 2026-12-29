@@ -2,12 +2,10 @@
 
 main()
 {
-    /*
-    ============================================================
+    /* =========================================================
                         FOR DÖNGÜSÜ
     ============================================================
-
-    Bir iþlemi belirli bir þart saðlandýðý sürece tekrar tekrar çalýþtýrmak için döngüler kullanýlýr.
+	Bir iþlemi belirli bir þart saðlandýðý sürece tekrar tekrar çalýþtýrmak için döngüler kullanýlýr.
 
     Genel yapý:
 
@@ -19,6 +17,20 @@ main()
     Örneðin:
 		int i;
         for (i = 0; i < 5; i++)
+        
+    ÇIKTI:
+    	0
+    	1
+    	2
+    	3
+    	4
+
+    	i = 0 ->  0 < 5  ->  çalýþýr
+    	i = 1 ->  1 < 5  ->  çalýþýr
+    	i = 2 ->  2 < 5  ->  çalýþýr
+    	i = 3 ->  3 < 5  ->  çalýþýr
+    	i = 4 ->  4 < 5  ->  çalýþýr
+    	i = 5 ->  5 < 5  ->  false -> döngü biter
 
     Burada:
 
@@ -31,66 +43,38 @@ main()
         2. Koþul kontrolü
         3. Döngü gövdesi
         4. Deðiþim
-        5. Tekrar koþul kontrolü
-    */
+        5. Tekrar koþul kontrolü */
+
+	printf("==== FOR DONGUSU ====\n");
 
     int i;
 
-    // 0'dan 4'e kadar sayýlarý yazdýrýr.
-    for (i = 0; i < 5; i++)
+    for (i = 0; i <= 10; i++) // 0'dan 10'a kadar sayýlarý yazdýrýr.
     {
         printf("%d\n", i);
     }
 
-    /*
-    ÇIKTI:
-
-    0
-    1
-    2
-    3
-    4
-
-    i = 0 ->  0 < 5  ->  çalýþýr
-    i = 1 ->  1 < 5  ->  çalýþýr
-    i = 2 ->  2 < 5  ->  çalýþýr
-    i = 3 ->  3 < 5  ->  çalýþýr
-    i = 4 ->  4 < 5  ->  çalýþýr
-    i = 5 ->  5 < 5  ->  false -> döngü biter
-    */
-
-    // 1'den 10'a kadar sayýlarý yazdýrýr.
-    for (i = 1; i <= 10; i++)
-    {
-        printf("%d ", i);
-    }
-    printf("\n");
-
-
-    // 10'dan 1'e doðru geri sayar.
     // i-- -> i deðerini 1 azaltýr. i -= 1 veya i = i - 1 ile ayný iþlevdedir. 
-    for (i = 10; i >= 1; i--)
+    for (i = 10; i >= 1; i--) // 10'dan 1'e doðru geri sayar.
     {
         printf("%d ", i);
     }
     printf("\n");
 
-
-    // 2'þer 2'þer artýrýr.
     // i += 2 -> i deðerine her turda 2 ekler.
-    for (i = 0; i <= 10; i += 2)
+    for (i = 0; i <= 10; i += 2)  // 2'þer 2'þer artýrýr.
     {
         printf("%d ", i);
     }
     printf("\n");
 
 
-    /*
-    ============================================================
+    /* =========================================================
                     FOR ÝÇERÝSÝNDE HESAPLAMA
-    ============================================================
-    */
+    ========================================================= */
 
+	printf("==== FOR DONGUSU ICINDE HESAPLAMA ====\n");
+	
     // 1'den 5'e kadar sayýlarýn toplamýný bulur.
     int toplam = 0;
 
@@ -114,16 +98,16 @@ main()
     */
 
 
-    /*
-    ============================================================
+    /* =========================================================
                         ÝÇ ÝÇE FOR
     ============================================================
 
     Bir for döngüsünün içerisinde baþka bir for döngüsü kullanýlabilir.
 
-    Buna nested loop (iç içe döngü) denir.
-    */
-
+    Buna nested loop (iç içe döngü) denir. */
+	
+	printf("==== IC ICE FOR DONGUSU ====\n");
+	
     int j;
 
     for (i = 1; i <= 3; i++)
@@ -134,24 +118,22 @@ main()
         }
     }
 
-    /*
-    Dýþ döngünün her turunda iç döngü baþtan sona çalýþýr.
+    /* Dýþ döngünün her turunda iç döngü baþtan sona çalýþýr.
 
     i = 1 -> j = 1, 2, 3
     i = 2 -> j = 1, 2, 3
-    i = 3 -> j = 1, 2, 3
-    */
+    i = 3 -> j = 1, 2, 3 */
 
 
-    /*
-    ============================================================
+    /* =========================================================
                             break
     ============================================================
 
     break bulunduðu döngüyü tamamen sonlandýrýr.
 
-    break çalýþtýðý anda döngünün koþulunun tekrar kontrol edilmesini beklemeden döngüden çýkýlýr.
-    */
+    break çalýþtýðý anda döngünün koþulunun tekrar kontrol edilmesini beklemeden döngüden çýkýlýr. */
+
+	printf("==== BREAK ====\n");
 
     for (i = 1; i <= 10; i++)
     {
@@ -165,22 +147,17 @@ main()
 
     printf("\n");
 
-    /*
-    ÇIKTI: 1 2 3 
-
-    i = 4 olduðunda break çalýþýr ve döngü tamamen sona erer.
-    */
+	// i = 4 olduðunda break çalýþýr ve döngü tamamen sona erer. 
 
 
-    /*
-    ============================================================
+    /* =========================================================
                           continue
     ============================================================
+	continue, o turdaki kalan kodlarý atlar ve bir sonraki iterasyona geçer.
 
-    continue, o turdaki kalan kodlarý atlar ve bir sonraki iterasyona geçer.
+    for döngüsünde continue çalýþtýðýnda deðiþim kýsmý (örneðin i++) yine çalýþýr. */
 
-    for döngüsünde continue çalýþtýðýnda deðiþim kýsmý (örneðin i++) yine çalýþýr.
-    */
+	printf("==== CONTINUE ====\n");
 
     for (i = 1; i <= 5; i++)
     {
@@ -194,11 +171,5 @@ main()
 
     printf("\n");
 
-    /*
-    ÇIKTI: 1 2 4 5
-
-    i = 3 olduðunda continue çalýþýr.
-
-    printf çalýþtýrýlmaz. Sonra for döngüsündeki i++ çalýþýr. i = 4 olur ve döngü devam eder.
-    */
+    // i = 3 olduðunda continue çalýþýr. printf çalýþtýrýlmaz. Sonra for döngüsündeki i++ çalýþýr. i = 4 olur ve döngü devam eder.
 }

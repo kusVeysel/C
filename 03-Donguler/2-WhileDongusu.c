@@ -6,8 +6,8 @@ main()
     ============================================================
                          WHILE DÖNGÜSÜ
     ============================================================
-
-    while döngüsü, verilen koþul TRUE olduðu sürece içerisindeki kodlarý tekrar tekrar çalýþtýrýr.
+	
+	while döngüsü, verilen koþul TRUE olduðu sürece içerisindeki kodlarý tekrar tekrar çalýþtýrýr.
 
     Genel yapýsý:
 
@@ -18,14 +18,13 @@ main()
 
     for döngüsünden farklý olarak baþlangýç ve deðiþim kýsmý while parantezinin içinde bulunmaz.
 
-    Bu iþlemleri kendimiz yaparýz.
-    */
+    Bu iþlemleri kendimiz yaparýz. */
 
-    /*
-    ============================================================
+    /* =========================================================
                     1. TEMEL WHILE ÖRNEÐÝ
-    ============================================================
-    */
+    ========================================================= */
+
+	printf("==== WHILE DONGUSU ====\n");
 
     int i = 0;
 
@@ -35,22 +34,6 @@ main()
         i++;
     }
 
-    /*
-    ÇIKTI:
-
-    0
-    1
-    2
-    3
-    4
-    */
-
-
-    /*
-    ============================================================
-                    2. 1'DEN 10'A KADAR
-    ============================================================
-    */
 
     i = 1;
 
@@ -63,12 +46,6 @@ main()
     printf("\n");
 
 
-    /*
-    ============================================================
-                    3. GERÝYE DOÐRU SAYMA
-    ============================================================
-    */
-
     i = 10;
 
     while (i >= 1)
@@ -80,12 +57,6 @@ main()
     printf("\n");
 
 
-    /*
-    ============================================================
-                    4. 2'ÞER 2'ÞER ARTIRMA
-    ============================================================
-    */
-
     i = 0;
 
     while (i <= 10)
@@ -96,12 +67,6 @@ main()
 
     printf("\n");
 
-
-    /*
-    ============================================================
-                    5. TOPLAMA ÝÞLEMÝ
-    ============================================================
-    */
 
     int toplam = 0;
     int sayi = 1;
@@ -125,19 +90,18 @@ main()
     sayi = 4 -> toplam = 10
     sayi = 5 -> toplam = 15
 
-    Sonuç: 15
-    */
+    Sonuç: 15 */
 
 
-    /*
-    ============================================================
+    /* =========================================================
                     6. KULLANICI ÝLE WHILE
     ============================================================
+	
+	while sadece belirli sayýda tekrar için kullanýlmaz.
 
-    while sadece belirli sayýda tekrar için kullanýlmaz.
+    Kullanýcý belirli bir deðer girene kadar iþlemi devam ettirebiliriz. */
 
-    Kullanýcý belirli bir deðer girene kadar iþlemi devam ettirebiliriz.
-    */
+	printf("==== BELIRLI SAYI GIRILENE KADAR SONSUZ DONGU ====\n");
 
     int girilen;
 
@@ -165,23 +129,22 @@ main()
 
         girilen != 0
 
-    þartý FALSE olur ve döngü sona erer.
-    */
+    þartý FALSE olur ve döngü sona erer. */
 
 
-    /*
-    ============================================================
+    /* =========================================================
                          7. BREAK
     ============================================================
+	
+	break bulunduðu döngüyü tamamen sonlandýrýr. */
 
-    break bulunduðu döngüyü tamamen sonlandýrýr.
-    */
+	printf("==== BREAK ====\n");
 
     i = 1;
 
     while (i <= 10)
     {
-        if (i == 5)
+        if (i == 4)
         {
             break;
         }
@@ -192,22 +155,16 @@ main()
 
     printf("\n");
 
-    /*
-    ÇIKTI:
-
-    1 2 3 4
-
-    i = 5 olduðunda break çalýþýr ve while döngüsü tamamen sona erer.
-    */
+	// i = 4 olduðunda break çalýþýr ve while döngüsü tamamen sona erer.
 
 
-    /*
-    ============================================================
+    /* =========================================================
                        8. CONTINUE
     ============================================================
+	
+	continue mevcut turdaki kalan kodlarý atlar ve sonraki tura geçer. */
 
-    continue mevcut turdaki kalan kodlarý atlar ve sonraki tura geçer.
-    */
+	printf("==== CONTINUE ====\n");
 
     i = 0;
 
@@ -224,18 +181,11 @@ main()
     }
 
     printf("\n");
-
-    /*
-    ÇIKTI: 1 2 4 5
-
-    i = 3 olduðunda continue çalýþýr.
-
-    printf çalýþtýrýlmaz ve sonraki tura geçilir.
-    */
+    
+	// i = 3 olduðunda continue çalýþýr. printf çalýþtýrýlmaz ve sonraki tura geçilir.
 
 
-    /*
-    ============================================================
+    /* =========================================================
                          ÖNEMLÝ
     ============================================================
 

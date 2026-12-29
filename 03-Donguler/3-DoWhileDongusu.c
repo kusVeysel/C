@@ -2,8 +2,7 @@
 
 main()
 {
-    /*
-    ============================================================
+    /* =========================================================
                         DO-WHILE DÖNGÜSÜ
     ============================================================
 
@@ -26,15 +25,14 @@ main()
         3. TRUE ise tekrar çalýþýr.
         4. FALSE ise döngü biter.
 
-    Dikkat: while (koþul); satýrýnýn sonunda ; bulunur.
-    */
+    Dikkat: while (koþul); satýrýnýn sonunda ; bulunur. */
 
 
-    /*
-    ============================================================
+    /* =========================================================
                     1. TEMEL DO-WHILE
-    ============================================================
-    */
+    ========================================================= */
+
+	printf("==== DO-WHILE DONGUSU ====\n");
 
     int i = 0;
 
@@ -45,26 +43,13 @@ main()
     }
     while (i < 5);
 
-    /*
-    ÇIKTI:
-
-    0
-    1
-    2
-    3
-    4
-    */
-
-
-    /*
-    ============================================================
+    /*=========================================================
                     2. WHILE ÝLE FARKI
     ============================================================
 
     while: Önce koþulu kontrol eder. FALSE ise hiç çalýþmayabilir.
 
-    do-while: Önce kodu çalýþtýrýr. Sonra koþulu kontrol eder. Bu nedenle en az 1 kez çalýþýr.
-    */
+    do-while: Önce kodu çalýþtýrýr. Sonra koþulu kontrol eder. Bu nedenle en az 1 kez çalýþýr. */
 
     int sayi = 10;
 
@@ -87,15 +72,14 @@ main()
         sayi = 10
         10 < 5 -> FALSE
 
-    Buna raðmen do-while içerisindeki kod önce çalýþýr.
-    */
+    Buna raðmen do-while içerisindeki kod önce çalýþýr. */
 
 
-    /*
-    ============================================================
+    /* =========================================================
                     3. 1'DEN 10'A KADAR
-    ============================================================
-    */
+    ========================================================= */
+
+	printf("==== dO--DO-WHILE ORNEKLER ====\n");
 
     i = 1;
 
@@ -109,12 +93,6 @@ main()
     printf("\n");
 
 
-    /*
-    ============================================================
-                    4. GERÝYE DOÐRU SAYMA
-    ============================================================
-    */
-
     i = 10;
 
     do
@@ -127,14 +105,8 @@ main()
     printf("\n");
 
 
-    /*
-    ============================================================
-                    5. KULLANICIDAN VERÝ ALMA
-    ============================================================
-
-    do-while kullanýcýdan en az 1 kez veri alýnmasý gereken durumlarda kullanýþlýdýr.
-    */
-
+	printf("==== BELIRLI SAYI GIRILENE KADAR SONSUZ DONGU ====\n");
+	
     int girilen;
 
     do
@@ -199,8 +171,9 @@ main()
                          7. BREAK
     ============================================================
 
-    break bulunduðu do-while döngüsünü tamamen sonlandýrýr.
-    */
+    break bulunduðu do-while döngüsünü tamamen sonlandýrýr. */
+
+	printf("==== BREAK ====\n");
 
     i = 1;
 
@@ -218,20 +191,16 @@ main()
 
     printf("\n");
 
-    /*
-    ÇIKTI: 1 2 3 4
-
-    i = 5 olduðunda break çalýþýr ve döngü tamamen sona erer.
-    */
+    //i = 5 olduðunda break çalýþýr ve döngü tamamen sona erer.
 
 
-    /*
-    ============================================================
+    /* =========================================================
                         8. CONTINUE
     ============================================================
 
-    continue mevcut turdaki kalan kodlarý atlar ve sonraki tura geçer.
-    */
+    continue mevcut turdaki kalan kodlarý atlar ve sonraki tura geçer. */
+
+	printf("==== CONTINUE ====\n");
 
     i = 0;
 
@@ -250,10 +219,5 @@ main()
 
     printf("\n");
 
-    /*
-    ÇIKTI: 1 2 4 5
-
-    i = 3 olduðunda continue çalýþýr.
-    printf çalýþtýrýlmaz ve sonraki tura geçilir.
-    */
+    // i = 3 olduðunda continue çalýþýr. printf çalýþtýrýlmaz ve sonraki tura geçilir. 
 }
